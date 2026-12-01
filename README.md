@@ -3,12 +3,8 @@
 ## AIM
 To develop an image classification model using transfer learning with VGG19 architecture for the given dataset.
 
-## Problem Statement and Dataset
-<img width="987" height="792" alt="image" src="https://github.com/user-attachments/assets/a96e37f9-d2f7-4492-bad6-a55fdc9a2ff4" />
-
-
 ## Neural Network Model
-Include the neural network model diagram.
+<img width="987" height="792" alt="image" src="https://github.com/user-attachments/assets/dd30d8ac-5f45-480a-a956-5664700fca18" />
 
 ## DESIGN STEPS
 
